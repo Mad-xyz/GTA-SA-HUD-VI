@@ -1,6 +1,6 @@
-![Captura de tela do GTA SA VI HUD](https://raw.githubusercontent.com/Mad-xyz/GTA-SA_VI-HUD/main/screenshot/Main.png)
+![Captura de tela do GTA SA HUD VI ](https://raw.githubusercontent.com/Mad-xyz/GTA-SA_VI-HUD/main/screenshot/Main.png)
 
-# GTA SA VI HUD
+# GTA SA HUD VI 
 
 [Read this page in English](README.en.md)
 
